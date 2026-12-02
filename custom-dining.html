@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Custom Dining Room — Structure Art Studio</title>
-<link rel="stylesheet" href="css/style.css"/>
+<link rel="stylesheet" href="style.css"/>
 </head>
 <body>
 <div class="lang-toggle">
@@ -79,6 +79,15 @@
   </div>
   <div class="products-grid">
     <div class="prod-card reveal">
+      <div class="prod-img" id="pi-custom7-cus" style="height:300px;background-size:cover;background-position:center;transition:transform 0.6s;"></div>
+      <div class="prod-info">
+        <div class="prod-cat" data-en="Custom Furniture" data-es="Muebles Custom">Custom Furniture</div>
+        <div class="prod-name" data-en="Sculptural Steel Base Dining Table" data-es="Mesa con Base Escultural de Acero">Sculptural Steel Base Dining Table</div>
+        <p class="prod-desc" data-en="Architectural intersecting matte-black steel base paired with stone or wood top. Custom built in Chicago." data-es="Base arquitectónica de acero negro mate con cubierta de piedra o madera. Fabricada a la medida en Chicago.">Architectural intersecting matte-black steel base paired with stone or wood top. Custom built in Chicago.</p>
+        <span class="prod-tag" data-en="Featured Project" data-es="Proyecto Destacado">Featured Project</span>
+      </div>
+    </div>
+    <div class="prod-card reveal">
       <div class="prod-img" id="pi-custom2-cus" style="height:300px;background-size:cover;background-position:center;transition:transform 0.6s;"></div>
       <div class="prod-info">
         <div class="prod-cat" data-en="Custom Furniture" data-es="Muebles Custom">Custom Furniture</div>
@@ -130,11 +139,12 @@
     <div class="footer-copy">Structureartco@gmail.com · +1 (708) 855-3201</div>
   </div>
 </footer>
-<script src="js/images.js"></script>
-<script src="js/main.js"></script>
+<script src="structure-art-studio/js/images.js"></script>
+<script src="structure-art-studio/js/main.js"></script>
 <script>
 document.querySelectorAll('.nav-logo-placeholder').forEach(el => el.innerHTML = LOGO_SVG);
-document.getElementById('ph-img').style.backgroundImage = `url(${IMGS.custom2})`;
+document.getElementById('ph-img').style.backgroundImage = `url(${IMGS.custom7})`;
+  document.getElementById("pi-custom7-cus").style.backgroundImage = `url(${IMGS.custom7})`;
   document.getElementById("pi-custom2-cus").style.backgroundImage = `url(${IMGS.custom2})`;
   document.getElementById("pi-custom1-cus").style.backgroundImage = `url(${IMGS.custom1})`;
   document.getElementById("pi-inspo3-cus").style.backgroundImage = `url(${IMGS.inspo3})`;
